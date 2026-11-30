@@ -9,6 +9,10 @@ permalink: /papers/
 
 Essays by Jeff Mitchell Geissler (*Scale with Jeff*) on program leadership, AI transformation, and business execution.
 
+## White papers
+
+[Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}) · November 2026
+
 ## AIPM series
 
 Republished here from [Substack](https://scalewithjeff.substack.com), where you can subscribe and comment.
