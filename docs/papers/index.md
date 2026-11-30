@@ -13,6 +13,8 @@ Essays by Jeff Mitchell Geissler (*Scale with Jeff*) on program leadership, AI t
 
 [Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}) · November 2026
 
+[Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}) · Companion to the white paper · November 2026
+
 ## AIPM series
 
 Republished here from [Substack](https://scalewithjeff.substack.com), where you can subscribe and comment.

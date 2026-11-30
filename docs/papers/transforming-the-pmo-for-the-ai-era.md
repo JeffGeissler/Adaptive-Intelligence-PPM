@@ -12,3 +12,5 @@ permalink: /papers/transforming-the-pmo-for-the-ai-era/
 How to use AI to spot trouble early, test progress against customer outcomes and decide what to fund.
 
 [Download the full white paper (Word, 1.3 MB)]({{ "/assets/papers/transforming-the-pmo-for-the-ai-era.docx" | relative_url }})
+
+Companion guide: [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}).
