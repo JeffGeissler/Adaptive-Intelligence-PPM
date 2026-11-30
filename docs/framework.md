@@ -1,37 +1,33 @@
 ---
 permalink: /framework/
-title: AIPM Framework v1.0
+title: AIPPM framework
 nav_order: 2
 description: "A framework for accelerating learning and measurable outcomes."
 ---
 
-# AIPM: Adaptive Intelligence for Portfolio, Program, and Project Management
+# The AIPPM framework
 
-## A framework for accelerating learning and measurable outcomes
+**Human Intelligence + Artificial Intelligence = Adaptive Intelligence.** People define the outcome, check the evidence, and own the decision. AI helps them locate signals across the records that teams already use.
 
-Jeff Mitchell Geissler | Scale with Jeff | Working version 1.0 | October 16, 2026
+In a portfolio review, start with a decision that is still open. If a sponsor wants to shorten onboarding, ask for the time from application to first successful use. Follow a case across teams, investigate conflicting records with the people who created them, and decide which change merits a trial. At the next review, compare elapsed time and rework with the starting point.
 
-November 2 supplement: the [framework and skill revision](../framework-review/) applies the October 31 essay's emphasis on purpose, collective capability, workflow design, and total effort to a cross-source portfolio review. The original framework below retains its version and evidence boundaries; the supplement records proposed behavior and pending evaluation.
+[Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}) · [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }})
 
-## Executive statement
-
-Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM) is an adaptive portfolio management framework that combines Agile and Lean principles with AI-assisted evidence synthesis, risk insight, and disciplined experimentation. It helps teams connect strategy to measurable outcomes, make cross-functional decisions, and adjust delivery as evidence changes. Leaders establish intent and boundaries; teams act within them; AI assists with information and analysis; people own commitments and consequences.
-
-Use Adaptive Intelligence for Portfolio, Program, and Project Management as a proposed expansion of AIPM. The name describes intelligence in the delivery system as well as the use of AI. It is a working name, not a claim of trademark exclusivity or industry certification.
+Earlier material: [October framework v1.0](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/be39278394f4c7f76bf5e93afc017e97ea640101/docs/framework.md) · [November skill revision]({{ "/framework-review/" | relative_url }}).
 
 ## The central proposition
 
 Treat a plan as the current hypothesis about how to achieve an outcome. Maintain explicit commitments, resource limits, acceptance criteria, and accountability. Change the route when evidence warrants it, and reconsider the outcome itself when customer needs or strategic assumptions change.
 
-Traditional portfolio or program management already addresses uncertainty. AIPM makes frequent evidence review and applied learning central to delivery, with AI assistance where it improves the total workflow. The software-to-AI analogy is a teaching device: predictable rules and probabilistic outputs call for different evaluation practices, but neither software nor organizational delivery is universally predictable.
+Traditional portfolio or program management already addresses uncertainty. AIPPM makes frequent evidence review and applied learning central to delivery, with AI assistance where it improves the total workflow. The software-to-AI analogy is a teaching device: predictable rules and probabilistic outputs call for different evaluation practices, but neither software nor organizational delivery is universally predictable.
 
 Success means better outcomes with acceptable quality, risk, total cost, and human effort. Faster task completion alone does not establish success. Faster failure is useful only when it limits exposure and informs a better next decision.
 
-## Where to apply AIPM
+## Where to apply AIPPM
 
 Apply the framework where related work crosses teams, suppliers, tools, or functions and the route to an outcome contains material uncertainty. Suitable starting points include a recurring dependency problem, slow cross-functional decisions, fragmented risk reporting, or a small AI-assisted workflow improvement.
 
-Use conventional repeatable procedures for well-understood work. Use bounded experiments for uncertain approaches. Use explicit reviews for consequential commitments. AIPM combines these practices rather than requiring every delivery task to become an experiment. Keep customer and product judgment close to the work.
+Use conventional repeatable procedures for well-understood work. Use bounded experiments for uncertain approaches. Use explicit reviews for consequential commitments. AIPPM combines these practices rather than requiring every delivery task to become an experiment. Keep customer and product judgment close to the work.
 
 ## Leadership foundations
 
@@ -45,20 +41,20 @@ These foundations come from the author's leadership writing. Financial fluency a
 
 ## Framework structure
 
-AIPM has six operating disciplines. These are ongoing capabilities, not six sequential gates. A recurring learning cycle connects them.
+AIPPM has six operating disciplines. These are ongoing capabilities, not six sequential gates. A recurring learning cycle connects them.
 
 | Discipline | Leadership question | Minimum useful record |
 | --- | --- | --- |
-| Strategic intent and value | What should improve, for whom, and why now? | Outcome agreement |
-| Evidence and shared understanding | What do we know, how current is it, and what conflicts? | Evidence record |
-| Risk and dependency readiness | What threatens the outcome, and when must we respond? | Exposure and dependency record |
-| Adaptive delivery and learning | What is the next useful increment or experiment? | Delivery or experiment card |
-| Decisions and economic judgment | Who must choose, by when, with what tradeoffs? | Decision brief |
-| Leadership and learning continuity | How does today's learning change tomorrow's work? | Applied lesson linked to a decision |
+| Strategic intent | What should improve, for whom, and why now? | Outcome agreement |
+| Shared evidence | What do we know, how current is it, and what conflicts? | Evidence record |
+| Risk readiness | What threatens the outcome, and when must we respond? | Exposure and dependency record |
+| Adaptive delivery | What is the next useful increment or experiment? | Delivery or experiment card |
+| Decision economics | Who must choose, by when, with what tradeoffs? | Decision brief |
+| Learning continuity | How does today's learning change tomorrow's work? | Applied lesson linked to a decision |
 
 Start with one shared document if that is sufficient. These records are logical information requirements, not a requirement to introduce six tools or templates.
 
-## Discipline one Strategic intent and value
+## Discipline one Strategic intent
 
 Define the beneficiary, desired change, strategic purpose, measure, baseline, target, observation window, and outcome owner. Include quality and harm boundaries, capacity and financial constraints, exclusions, and what will be deferred. Make explicit how priorities resolve conflicts.
 
@@ -68,7 +64,7 @@ Use forecasts appropriate to the information available. Show assumptions and ran
 
 **Completion test:** The team can explain the intended change and how it will judge progress without describing only tasks or dates.
 
-## Discipline two Evidence and shared understanding
+## Discipline two Shared evidence
 
 Bring together the minimum evidence required for the pending question. Relevant sources may include work trackers, financial records, dependency plans, supplier updates, quality observations, and customer feedback. Preserve access permissions and source context when combining them.
 
@@ -80,7 +76,7 @@ Begin with uploads or a bounded export. Add read-only integrations when access, 
 
 **Completion test:** A reviewer can trace and challenge the basis of a material conclusion.
 
-## Discipline three Risk and dependency readiness
+## Discipline three Risk readiness
 
 Distinguish risks that may occur, issues already occurring, and blockers preventing progress. Record the affected outcome, cause or condition, plausible consequence, urgency, response, owner, and review date. Assess likelihood where evidence supports it; otherwise record uncertainty rather than inventing precision.
 
@@ -90,7 +86,7 @@ Set response triggers in advance where practical. Triggers may include a deadlin
 
 **Completion test:** Each material exposure has a response path and a person able to act before options disappear.
 
-## Discipline four Adaptive delivery and learning
+## Discipline four Adaptive delivery
 
 Use the following recurring cycle:
 
@@ -107,7 +103,7 @@ Use existing delivery events to run this cycle. In Scrum, outcome and experiment
 
 **Completion test:** Each completed test informs a real decision; each lesson changes a proposed or accepted next action.
 
-## Discipline five Decisions and economic judgment
+## Discipline five Decision economics
 
 Give each material choice one accountable decision owner, a required date, alternatives including waiting or doing nothing, evidence, tradeoffs, and conditions that would change the recommendation. Distinguish reversible choices from difficult-to-reverse commitments. Record consequences of delay with the basis for any estimate.
 
@@ -117,7 +113,7 @@ Record decided, deferred, or escalated status. For deferral, identify the missin
 
 **Completion test:** The decision record enables action and a later review of whether the reasoning held.
 
-## Discipline six Leadership and learning continuity
+## Discipline six Learning continuity
 
 Maintain a steady operating rhythm and make early disclosure safe. Leaders should ask what in the system produced a result before assigning blame. Accountability remains explicit, including corrective action for repeated failures of agreed responsibilities.
 
@@ -140,7 +136,7 @@ Build skills by pairing AI assistance with human reasoning rather than outsourci
 
 AI can assist the management of any appropriate program; a program need not deliver an AI product. When it does deliver AI capabilities, include evaluation across representative cases, data changes, model changes, monitoring, fallback, and incident ownership as part of acceptance and lifecycle management.
 
-Keep the current companion skill advisory. AIPM as a framework can accommodate later authorized automation, but moving from advice to action requires a separate decision about permissions, bounded authority, monitoring, failure response, and recovery. A skill's instructions do not create connector access or execution rights.
+Keep the current companion skill advisory. AIPPM as a framework can accommodate later authorized automation, but moving from advice to action requires a separate decision about permissions, bounded authority, monitoring, failure response, and recovery. A skill's instructions do not create connector access or execution rights.
 
 When requested, a host may assign two or more agents a shared goal and complementary evidence work. Their exchange should retain primary sources, challenge assumptions, and preserve unresolved disagreement before producing a single PM/team action brief. The coordinator remains responsible for synthesis. Internal agent cooperation does not authorize messages to people, source-system changes, or human commitments; proposed actions still need the appropriate owner. See the [multi-agent protocol](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/skills/aipm/references/multi-agent-review.md).
 
@@ -226,9 +222,9 @@ This sequence is a proposed pilot pattern. Tailor timing to observation windows;
 
 ## Distinctive contribution and relationship to other practices
 
-AIPM's proposed contribution is the practical connection among strategic outcomes, inspectable evidence across tools, risk and dependency readiness, decision ownership, economic judgment, and applied learning. Its identity comes from this combination and the author's articulation and implementation of it, not from claiming exclusive ownership of experiments, adaptive planning, or AI-assisted synthesis.
+AIPPM's proposed contribution is the practical connection among strategic outcomes, inspectable evidence across tools, risk and dependency readiness, decision ownership, economic judgment, and applied learning. Its identity comes from this combination and the author's articulation and implementation of it, not from claiming exclusive ownership of experiments, adaptive planning, or AI-assisted synthesis.
 
-Agile principles provide a foundation for adaptation and collaboration [1]. Scrum explicitly incorporates empiricism and inspection/adaptation [2]. Lean provides a foundation for experimentation and improvement [3]. NIST provides public references for AI risk management [4]. Related public work already explores AI within PDCA [5]. AIPM should acknowledge that overlap and demonstrate its usefulness through transparent examples and field evaluation.
+Agile principles provide a foundation for adaptation and collaboration [1]. Scrum explicitly incorporates empiricism and inspection/adaptation [2]. Lean provides a foundation for experimentation and improvement [3]. NIST provides public references for AI risk management [4]. Related public work already explores AI within PDCA [5]. AIPPM should acknowledge that overlap and demonstrate its usefulness through transparent examples and field evaluation.
 
 This framework is developed from the author's own leadership writing. Its examples are fictional, and it does not describe any organization's internal implementation, data, or results.
 
@@ -250,4 +246,4 @@ Validate with a real bounded pilot before presenting effectiveness claims. Refin
 
 Key themes draw on the author's writing, including *An Essential Guide to Leadership*, *Strategic Thinking for Business and Technology*, *Financial Fluency for Program Leaders*, *Tactics Every Program Manager Should Master*, *Strategy in Motion*, *Metrics That Matter*, *The Hidden Cost of Misalignment*, *Leadership Without Drama*, and essays on AI governance and operating leadership.
 
-No field validation of AIPM is claimed yet.
+No field validation of AIPPM is claimed yet.

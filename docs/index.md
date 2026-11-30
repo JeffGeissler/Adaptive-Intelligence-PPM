@@ -1,28 +1,29 @@
 ---
 title: Home
 nav_order: 1
-description: "AIPM: an outcome-centered framework and AI skills for portfolio, program, and project management."
+description: "AIPPM: an outcome-centered framework and AI skills for portfolio, program, and project management."
 permalink: /
 ---
 
-# Adaptive Intelligence for Portfolio, Program, and Project Management
+# Adaptive Intelligence Portfolio and Program Management
 {: .fs-8 }
 
-An outcome-centered framework for portfolio, program, and project management, with companion AI skills that help leaders examine evidence, challenge assumptions, and adapt.
-{: .fs-6 .fw-300 }
+Three pilots meet their targets. The sponsor can fund one. Which investment will help customers get up and running sooner?
 
-[Read the framework]({{ "/framework/" | relative_url }}){: .btn .btn-primary .mr-2 }
-[Explore the skills]({{ "/skills/" | relative_url }}){: .btn .mr-2 }
-[Read the papers]({{ "/papers/" | relative_url }}){: .btn .mr-2 }
-[Try the demo]({{ "/demo/" | relative_url }}){: .btn }
+Adaptive Intelligence Portfolio and Program Management (AIPPM) helps a PMO answer that question. AI can assemble a timeline from an application, a setup ticket, and a support request. The people who handled the work can explain why a customer was still waiting after setup was marked complete. Together they give the sponsor evidence for a decision and a way to check what changed.
 
----
+[Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}){: .btn .btn-primary .mr-2 }
+[Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}){: .btn }
 
-> **Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.**
+## From a team signal to a portfolio decision
 
-AIPM treats a plan as the current hypothesis about how to achieve an outcome. It keeps commitments, constraints, and accountability explicit while changing the route when evidence warrants it, and it reconsiders the outcome itself when customer needs or strategy change. Success means better outcomes with acceptable quality, risk, total cost, and human effort. Faster task completion alone does not establish success.
+| Who is reviewing the work? | What decision can they make? |
+|---|---|
+| Scrum Master or agile coach | Check a recurring wait with the people doing the work. If several teams see it, bring the receiving team into the conversation. |
+| Program manager | Trace the handoff from application to first successful use. Agree who can change it and what evidence will show whether the change helped. |
+| Portfolio leader or sponsor | Compare the customer benefit, cost of waiting, and work each option would displace. Name the outcome to revisit after funding. |
 
-*AIPM isn't about making teams better at following a methodology. It's about making teams better at achieving meaningful outcomes, even when that requires challenging the methodology itself.*
+[Explore the framework]({{ "/framework/" | relative_url }}) · [Choose an advisory skill]({{ "/skills/" | relative_url }}) · [Try the fictional portfolio demo]({{ "/demo/" | relative_url }})
 
 ## Three leadership principles
 
@@ -38,20 +39,18 @@ Cycle: **Purpose → Challenge → Experiment → Learn → Adapt → Reassess a
 
 ## Six operating disciplines
 
-Detailed in the [AIPM Framework v1.0]({{ "/framework/" | relative_url }}).
+Detailed in the [AIPPM framework]({{ "/framework/" | relative_url }}).
 
 These are ongoing capabilities, not sequential gates.
 
 | Discipline | Leadership question |
 |---|---|
-| Strategic intent and value | What should improve, for whom, and why now? |
-| Evidence and shared understanding | What do we know, how current is it, and what conflicts? |
-| Risk and dependency readiness | What threatens the outcome, and when must we respond? |
-| Adaptive delivery and learning | What is the next useful increment or experiment? |
-| Decisions and economic judgment | Who must choose, by when, with what tradeoffs? |
-| Leadership and learning continuity | How does today's learning change tomorrow's work? |
-
-AIPM complements Agile, Scrum, and Lean rather than replacing them. It is a working framework: no field validation is claimed yet, and the skills are advisory aids, not autonomous agents.
+| Strategic intent | What should improve, for whom, and why now? |
+| Shared evidence | What do we know, how current is it, and what conflicts? |
+| Risk readiness | What threatens the outcome, and when must we respond? |
+| Adaptive delivery | What is the next useful increment or experiment? |
+| Decision economics | Who must choose, by when, with what tradeoffs? |
+| Learning continuity | How does today's learning change tomorrow's work? |
 
 ## About
 

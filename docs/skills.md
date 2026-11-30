@@ -4,15 +4,27 @@ nav_order: 4
 permalink: /skills/
 ---
 
-# AIPM AI skills
+# AIPPM advisory AI skills
 
-Eleven reusable skills turn AIPM into repeatable AI assistance across project, program, and portfolio management. A *skill* is a packaged set of instructions for a defined task: when to use it, what evidence it needs, how to reason, and what useful result to produce. Skills share the same operating rules. A host can assign them to collaborating agents; a skill file itself does not create an agent runtime.
+Eleven reusable skills turn AIPPM into repeatable AI assistance across project, program, and portfolio management. A *skill* is a packaged set of instructions for a defined task: when to use it, what evidence it needs, how to reason, and what useful result to produce. Skills share the same operating rules. A host can assign them to collaborating agents; a skill file itself does not create an agent runtime.
+
+## Choose a skill for the decision in front of you
+
+| When you need to know… | Start with | Ask it to produce |
+|---|---|---|
+| Why is a customer still waiting after setup? | Evidence Brief | A dated timeline with source links and any missing first-use evidence. |
+| Can the receiving team act in time? | Dependency Readiness and Exposure | The handoff, acceptance condition, latest useful response time, and person who can resolve it. |
+| Which pilot should the sponsor expand? | Decision Brief | Feasible options, the cost of waiting, and the customer outcome to check after the decision. |
+
+The eleven published skills prepare evidence and recommendations. If you want an agent to change a record or submit an order, the companion guide describes how to authorize that action, verify the result, and recover from a failed or uncertain run. Read [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}).
+
+## Skill catalog
 
 Each skill is **self-contained**. Install only the one you need, or install all of them with the `aipm` umbrella skill, which routes a request to the right one.
 
 | Skill | Central question | Produces |
 |---|---|---|
-| [`aipm`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm) (umbrella) | Which AIPM help does this need? | Routing, end-to-end cycles, framework explanation |
+| [`aipm`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm) (umbrella) | Which AIPPM help does this need? | Routing, end-to-end cycles, framework explanation |
 | [`aipm-true-north`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm-true-north) | What are we trying to accomplish, for whom, and why now? | Outcome agreement |
 | [`aipm-portfolio-choices`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm-portfolio-choices) | What should we start, sequence, defer, or stop? | Feasible scenario comparison |
 | [`aipm-evidence-brief`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm-evidence-brief) | What do we know, what changed, what is disputed? | Traceable evidence brief |

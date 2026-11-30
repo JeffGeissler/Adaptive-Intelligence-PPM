@@ -9,11 +9,15 @@ permalink: /papers/
 
 Essays by Jeff Mitchell Geissler (*Scale with Jeff*) on program leadership, AI transformation, and business execution.
 
-## White papers
+## AIPPM white papers
 
 [Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}) · November 2026
 
+How PMO leaders can follow a customer outcome across programs and use the evidence to guide investment.
+
 [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}) · Companion to the white paper · November 2026
+
+How to delegate work to agents, set authority for each action, and verify what the receiving team can accept.
 
 ## AIPM series
 

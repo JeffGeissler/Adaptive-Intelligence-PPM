@@ -12,7 +12,7 @@ A fully fictional demo for talks and workshops. **Lumen Ridge Outfitters**, an i
 |---|---|
 | **monday.com** | Portfolio candidates and the executive status board, including a stale *green* status |
 | **Jira** | Delivery backlog, test tracker, risks, and dependencies |
-| **GitHub** | AIPM records (outcome agreements, decision briefs, experiment cards) as issue forms on a Project board |
+| **GitHub** | AIPPM records (outcome agreements, decision briefs, experiment cards) as issue forms on a Project board |
 | **Documents** | Status notes, a vendor email, a business case, and experiment results |
 | **Slack or Teams (optional)** | Synthetic thread context for acceptance scope, an unscheduled review, tentative capacity, and benefit overlap; local fixtures, not a provisioned live environment |
 
@@ -29,3 +29,7 @@ All names, organizations, and numbers are synthetic.
 For a connected portfolio story, use the [cross-source interaction script](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/portfolio-interactions.md). It includes bounded source access, conditional allocation scenarios, follow-up questions, and source-failure variants. The [evaluation protocol](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/evals/cross-source-portfolio.md) separates prepared demonstrations from measured accuracy, usefulness, and total human effort. No efficiency gain is claimed from the script alone.
 
 The [two-agent action-brief demo](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/multi-agent-review.md) extends the story to agents exchanging evidence and challenging risks, issues, and blockers before identifying PM/team actions. It includes unavailable-agent and disagreement variants; actual cooperation requires host support.
+
+## Use the demo in a PMO review
+
+Ask the sponsor which improvement deserves the next unit of capacity. Trace one support case from intake through resolution, check whether it reopened, and compare the options with the receiving team. Use the [advisory skills]({{ "/skills/" | relative_url }}) to document the evidence and the decision.

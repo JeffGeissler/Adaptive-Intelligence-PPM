@@ -2,7 +2,7 @@
 permalink: /principles/
 title: "True North, Stay on Target, Break the Mold"
 nav_order: 3
-description: "Three leadership principles at the heart of AIPM."
+description: "Three leadership principles at the heart of AIPPM."
 ---
 
 # True North, Stay on Target, and Break the Mold
@@ -11,7 +11,7 @@ description: "Three leadership principles at the heart of AIPM."
 
 ## Summary
 
-Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM) is an outcome-centered approach to leadership and delivery. It challenges leaders to keep reconnecting their teams' activities with the purpose those activities serve, while making room to question assumptions and experiment with better approaches.
+Adaptive Intelligence Portfolio and Program Management (AIPPM) is an outcome-centered approach to leadership and delivery. It challenges leaders to keep reconnecting their teams' activities with the purpose those activities serve, while making room to question assumptions and experiment with better approaches.
 
 Three complementary principles carry that idea:
 
@@ -20,6 +20,10 @@ Three complementary principles carry that idea:
 3. **Break the Mold: challenge established practices.** Begin by doing *one thing uncomfortably differently*, then invite the team to challenge assumptions and experiment as well.
 
 Together they form a practical cycle: **Purpose → Challenge → Experiment → Learn → Adapt → Reassess alignment.**
+
+## Applying the principles in an onboarding review
+
+**True North.** Agree that the outcome is a customer’s first successful use. **Stay on Target.** Compare the setup timestamp with first use and ask the receiving team to explain the gap. **Break the Mold.** Test one change to the handoff and bring the next group’s waiting time and error rate to the review.
 
 ## Where it starts
 
@@ -86,7 +90,7 @@ They hold each other in productive tension:
 - **Without Stay on Target**, teams become busy without delivering value.
 - **Without Break the Mold**, teams become efficient at preserving practices that no longer work.
 
-AIPM aims to combine **adaptability with accountability**.
+AIPPM aims to combine **adaptability with accountability**.
 
 ## A Monday-morning application
 
@@ -100,7 +104,7 @@ Keep it lightweight. This is a leadership habit, **not another governance layer*
 
 ## Leadership starts with example
 
-In AIPM, **the leader goes first**. Rather than instructing the team to innovate, the leader shows a willingness to question their own habits and assumptions. That example helps make challenge safe: questioning an established process is not resistance or insubordination; it can be a contribution to better outcomes. The invitation must be genuine, with room for evidence that contradicts the leader's initial view.
+In AIPPM, **the leader goes first**. Rather than instructing the team to innovate, the leader shows a willingness to question their own habits and assumptions. That example helps make challenge safe: questioning an established process is not resistance or insubordination; it can be a contribution to better outcomes. The invitation must be genuine, with room for evidence that contradicts the leader's initial view.
 
 ## Break the Mold
 
@@ -122,7 +126,7 @@ Not every experiment will succeed. That's not a reason to avoid trying; it's a r
 
 ## Working thesis
 
-> **AIPM isn't about making teams better at following a methodology. It's about making teams better at achieving meaningful outcomes, even when that requires challenging the methodology itself.**
+> **AIPPM isn't about making teams better at following a methodology. It's about making teams better at achieving meaningful outcomes, even when that requires challenging the methodology itself.**
 
 This framing complements Agile and Lean rather than dismissing them. It treats methods as adaptable instruments in service of outcomes, with leadership judgment, experimentation, and evidence guiding their use.
 

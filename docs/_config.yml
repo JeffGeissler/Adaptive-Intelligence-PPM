@@ -1,7 +1,7 @@
-title: Adaptive Intelligence for PPM
+title: "AIPPM · Scale with Jeff"
 description: >-
-  AIPM — an outcome-centered framework for project, program, and portfolio
-  management, with companion AI skills. By Jeff Mitchell Geissler, Scale with Jeff.
+  Adaptive Intelligence Portfolio and Program Management — a framework for PMO transformation,
+  advisory AI skills, and managing agent-performed work. By Jeff Mitchell Geissler, Scale with Jeff.
 author: Jeff Mitchell Geissler
 url: https://jeffgeissler.github.io
 baseurl: /Adaptive-Intelligence-PPM
@@ -20,7 +20,7 @@ aux_links_new_tab: true
 footer_content: >-
   © 2026 Jeff Mitchell Geissler · Scale with Jeff ·
   Licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
-  AIPM is a working framework; no field validation is claimed yet.
+  AIPPM is a working framework.
 exclude:
   - README.md
 permalink: pretty

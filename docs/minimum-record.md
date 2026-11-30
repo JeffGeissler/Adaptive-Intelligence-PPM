@@ -3,9 +3,9 @@ title: Minimum record template
 nav_order: 7
 ---
 
-# AIPM reusable minimum record
+# AIPPM reusable minimum record
 
-From AIPM Framework v1.0. These are logical information requirements, not a requirement for six tools; one shared document is often enough. Mark unknowns rather than filling them with invented facts, and label unconfirmed owners as *proposed*.
+Adapted from the original October framework. These are logical information requirements, not a requirement for six tools; one shared document is often enough. Mark unknowns rather than filling them with invented facts, and label unconfirmed owners as *proposed*.
 
 | Field | Produced by skill |
 |---|---|
@@ -21,3 +21,7 @@ From AIPM Framework v1.0. These are logical information requirements, not a requ
 | Observed result and total effort: | aipm-benefits-adoption |
 | Continue, pivot, stop, or explicitly inconclusive: | aipm-applied-learning |
 | Applied lesson, action owner, and review date: | aipm-applied-learning |
+
+## When an agent performs the work
+
+Add the action authorized, its limits, the acceptance owner, and the evidence needed to confirm the outcome. Record the last confirmed state if a run stops. The [companion guide]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}) includes a delegation agreement, an exception brief, and an acceptance and learning record.
