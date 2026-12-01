@@ -10,7 +10,7 @@ permalink: /papers/managing-agent-performed-work-with-aippm/
 
 A practical extension for portfolio, program, and project management.
 
-[Download the companion guide (Word)]({{ "/assets/papers/managing-agent-performed-work-with-aippm.docx" | relative_url }})
+[Download the companion guide (PDF, 9.0 MB)]({{ "/assets/papers/managing-agent-performed-work-with-aippm.pdf" | relative_url }})
 
 ## When an agent reports that the work is finished
 
