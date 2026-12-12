@@ -1,13 +1,13 @@
 ---
 name: aipm-dependency-readiness
-description: AIPM Dependency Readiness and Exposure — assess risks, issues, blockers, and cross-team or supplier dependencies against demonstrated readiness, and identify when response options will close. Use whenever someone is coordinating cross-team or multi-vendor delivery, preparing a release or cutover, reviewing a RAID log, asking "what could derail this?", checking supplier readiness, or deciding whether to escalate — even if they just paste a dependency list or risk register.
+description: AIPPM Dependency Readiness and Exposure — assess risks, issues, blockers, and cross-team or supplier dependencies against demonstrated readiness, and identify when response options will close. Use whenever someone is coordinating cross-team or multi-vendor delivery, preparing a release or cutover, reviewing a RAID log, asking "what could derail this?", checking supplier readiness, or deciding whether to escalate — even if they just paste a dependency list or risk register.
 ---
 
 # Dependency Readiness and Exposure
 
 **Central question:** What could prevent the outcome, and when will our response options narrow?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline three: *risk and dependency readiness*. The point is not a longer risk register; it is making sure each material exposure has a response path and a person able to act before options disappear.
+Part of Adaptive Intelligence PPM (AIPPM), discipline three: *risk and dependency readiness*. The point is not a longer risk register; it is making sure each material exposure has a response path and a person able to act before options disappear.
 
 ## When to use
 
@@ -65,7 +65,7 @@ Peer challenge, corrections, and unresolved disagreements (if multi-agent):
 
 Uses **aipm-evidence-brief**; consequential responses go to **aipm-decision-brief**; portfolio-wide bottlenecks go to **aipm-portfolio-choices**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

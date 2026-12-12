@@ -25,7 +25,7 @@ This revision implements that advisory workflow in Markdown. It does not impleme
 
 ## Editorial and evidence boundaries
 
-The supplied essay calls the approach AIPM, while the request uses AIPPM. Recognize both terms without renaming installed skill folders or rewriting the existing framework title. A formal naming change remains an author decision.
+This review predates the public name Adaptive Intelligence PPM (AIPPM). The installed skill IDs and folder names still use the original `aipm` prefix for compatibility.
 
 The essay includes reported practitioner observations with explicit limitations and pending corroboration. The public repository currently states that no field validation is claimed. Retain that boundary: the observations are not independent effectiveness evidence and are not the synthetic demo. Publication of any case material requires a separate provenance and confidentiality review.
 

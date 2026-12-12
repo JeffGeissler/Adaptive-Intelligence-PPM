@@ -1,19 +1,24 @@
 ---
 title: Home
 nav_order: 1
-description: "AIPPM: an outcome-centered framework and AI skills for portfolio, program, and project management."
+description: "Adaptive Intelligence PPM (AIPPM): an outcome-centered framework and AI skills for portfolio, program, and project management."
 permalink: /
 ---
 
-# Adaptive Intelligence Portfolio and Program Management
+# Adaptive Intelligence PPM (AIPPM)
 {: .fs-8 }
+
+Adaptive Intelligence Portfolio and Program Management
+{: .fs-5 }
 
 Three pilots meet their targets. The sponsor can fund one. Which investment will help customers get up and running sooner?
 
-Adaptive Intelligence Portfolio and Program Management (AIPPM) helps a PMO answer that question. AI can assemble a timeline from an application, a setup ticket, and a support request. The people who handled the work can explain why a customer was still waiting after setup was marked complete. Together they give the sponsor evidence for a decision and a way to check what changed.
+AIPPM helps a PMO answer that question. AI can assemble a timeline from an application, a setup ticket, and a support request. The people who handled the work can explain why a customer was still waiting after setup was marked complete. Together they give the sponsor evidence for a decision and a way to check what changed.
 
 [Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}){: .btn .btn-primary .mr-2 }
 [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}){: .btn }
+
+Want to apply AIPPM with your team? Jeff runs workshops, advisory pilots and coaching at [scalewithjeff.com](https://scalewithjeff.com).
 
 ## From a team signal to a portfolio decision
 
@@ -56,4 +61,4 @@ These are ongoing capabilities, not sequential gates.
 
 **Jeff Mitchell Geissler** writes about program leadership, AI transformation, and business execution as *Scale with Jeff* on [Substack](https://scalewithjeff.substack.com) and [Medium](https://medium.com/@ccrhyyww).
 
-Content is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and adapt with attribution, non-commercially. For commercial use, workshops, or speaking, get in touch through Substack.
+Content is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and adapt with attribution, non-commercially. For [commercial use](https://scalewithjeff.com/#contact), [workshops](https://scalewithjeff.com/?topic=workshop&offer=intro#contact), or [speaking](https://scalewithjeff.com/?topic=speaking#contact), contact Jeff at Scale with Jeff.

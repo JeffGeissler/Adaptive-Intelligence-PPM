@@ -1,5 +1,5 @@
 {
-  "description": "Representative test prompts for the AIPM skills, from the draft's evaluation cases: contradictory reports, missing baselines, scarce shared capacity, sunk-cost pressure, a failed experiment, and claimed savings that are only released time. Prompts only; assertions to be added before any eval run. All scenarios fictional.",
+  "description": "Representative test prompts for the AIPPM skills, from the draft's evaluation cases: contradictory reports, missing baselines, scarce shared capacity, sunk-cost pressure, a failed experiment, and claimed savings that are only released time. Prompts only; assertions to be added before any eval run. All scenarios fictional.",
   "evals": [
     {
       "id": 1,

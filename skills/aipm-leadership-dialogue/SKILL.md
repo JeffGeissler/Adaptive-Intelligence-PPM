@@ -1,13 +1,13 @@
 ---
 name: aipm-leadership-dialogue
-description: AIPM Leadership Challenge and Team Dialogue — help a leader examine their own assumptions first, then prepare neutral questions, alternative interpretations, and a genuine invitation for the team to challenge the approach, ending with one leader-owned change to test. Use whenever a leader is preparing a difficult review, wants to challenge an established process without blaming the team, wants to invite dissent or make it safer to raise problems, or asks "what might I be missing?" — even if they frame it as meeting prep.
+description: AIPPM Leadership Challenge and Team Dialogue — help a leader examine their own assumptions first, then prepare neutral questions, alternative interpretations, and a genuine invitation for the team to challenge the approach, ending with one leader-owned change to test. Use whenever a leader is preparing a difficult review, wants to challenge an established process without blaming the team, wants to invite dissent or make it safer to raise problems, or asks "what might I be missing?" — even if they frame it as meeting prep.
 ---
 
 # Leadership Challenge and Team Dialogue
 
 **Central question:** What might we be overlooking, and how can we make it easier to surface?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline six: *leadership and learning continuity*. In AIPM **the leader goes first**: before asking the team to break the mold, the leader examines their own habits and assumptions. Challenging an established process is then treated as a contribution rather than resistance. The invitation must be genuine, with room for evidence that contradicts the leader's view.
+Part of Adaptive Intelligence PPM (AIPPM), discipline six: *leadership and learning continuity*. In AIPPM **the leader goes first**: before asking the team to break the mold, the leader examines their own habits and assumptions. Challenging an established process is then treated as a contribution rather than resistance. The invitation must be genuine, with room for evidence that contradicts the leader's view.
 
 ## When to use
 
@@ -54,7 +54,7 @@ Proposed follow-through (for group agreement, not assumed):
 
 The leader's change can become an **aipm-break-the-mold** experiment; what is learned goes to **aipm-applied-learning**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

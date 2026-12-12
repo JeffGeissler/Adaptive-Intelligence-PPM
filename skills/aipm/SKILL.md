@@ -1,17 +1,17 @@
 ---
 name: aipm
-description: AIPM / AIPPM (Adaptive Intelligence for Portfolio, Program, and Project Management) umbrella skill — orients a project, program, or portfolio request to the right AIPM discipline, runs multi-step AIPM cycles (True North → Evidence → Decision; or Purpose → Challenge → Experiment → Learn → Adapt → Reassess), coordinates requested multi-agent evidence reviews and PM/team action briefs, and explains the framework. Use whenever someone mentions AIPM, asks for help running or reviewing a project, program, or portfolio and it's unclear which kind of help they need, wants a full review cycle from one set of documents, asks "where do I start?", or wants to apply the framework end to end.
+description: Adaptive Intelligence PPM (AIPPM) umbrella skill — orients a project, program, or portfolio request to the right AIPPM discipline, runs multi-step AIPPM cycles (True North → Evidence → Decision; or Purpose → Challenge → Experiment → Learn → Adapt → Reassess), coordinates requested multi-agent evidence reviews and PM/team action briefs, and explains the framework. Use whenever someone mentions AIPPM, asks for help running or reviewing a project, program, or portfolio and it's unclear which kind of help they need, wants a full review cycle from one set of documents, asks "where do I start?", or wants to apply the framework end to end.
 ---
 
-# AIPM: Adaptive Intelligence for Portfolio, Program, and Project Management
+# Adaptive Intelligence PPM (AIPPM)
 
 > **Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.**
 
-AIPM is an outcome-centered approach to project, program, and portfolio management (PPM). It treats a plan as the current hypothesis about how to achieve an outcome, makes evidence inspectable, gives every material choice an owner, and turns learning into changed practice. *AIPM isn't about making teams better at following a methodology. It's about making teams better at achieving meaningful outcomes, even when that requires challenging the methodology itself.*
+AIPPM is an outcome-centered approach to project, program, and portfolio management (PPM). It treats a plan as the current hypothesis about how to achieve an outcome, makes evidence inspectable, gives every material choice an owner, and turns learning into changed practice. *AIPPM isn't about making teams better at following a methodology. It's about making teams better at achieving meaningful outcomes, even when that requires challenging the methodology itself.*
 
 This skill is the entry point. It works out what the person needs, routes to one focused skill or chains several, and keeps the outputs connected. Most requests need **one** skill. Run a sequence only when the person asks for an end-to-end pass or the material clearly spans several questions.
 
-Recognize **AIPPM** as an alias for this framework in requests. Keep the existing `aipm-*` identifiers.
+Recognize the legacy `aipm` alias (case-insensitive) as well as AIPPM in requests. Keep the existing `aipm-*` identifiers.
 
 ## Cross-source portfolio and program reviews
 
@@ -88,9 +88,9 @@ Rigor follows consequence, not team size.
 
 ## Explain the framework
 
-When asked what AIPM is, explain the six disciplines (ongoing capabilities, not sequential gates): **strategic intent and value; evidence and shared understanding; risk and dependency readiness; adaptive delivery and learning; decisions and economic judgment; leadership and learning continuity.** Add the three leadership principles: **True North** (keep the end in mind), **Stay on Target** (continually test alignment), and **Break the Mold** (one uncomfortable challenge, leader first). Say plainly that AIPM complements Agile, Scrum, and Lean rather than replacing them, and that no field validation is claimed yet.
+When asked what AIPPM is, explain the six disciplines (ongoing capabilities, not sequential gates): **strategic intent and value; evidence and shared understanding; risk and dependency readiness; adaptive delivery and learning; decisions and economic judgment; leadership and learning continuity.** Add the three leadership principles: **True North** (keep the end in mind), **Stay on Target** (continually test alignment), and **Break the Mold** (one uncomfortable challenge, leader first). Say plainly that AIPPM complements Agile, Scrum, and Lean rather than replacing them, and that no field validation is claimed yet.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

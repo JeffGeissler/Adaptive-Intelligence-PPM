@@ -1,13 +1,13 @@
 ---
 name: aipm-portfolio-choices
-description: AIPM Portfolio Choices and Capacity — compare feasible portfolio scenarios to decide what to start, sequence, defer, or stop under funding and skill-specific capacity limits. Use whenever someone is prioritizing a backlog of initiatives, allocating budget, running demand or capacity planning, handling constrained specialist teams, comparing "what if we prioritize X over Y" mixes, or reviewing a portfolio — even if they just ask "which of these projects should we do?"
+description: AIPPM Portfolio Choices and Capacity — compare feasible portfolio scenarios to decide what to start, sequence, defer, or stop under funding and skill-specific capacity limits. Use whenever someone is prioritizing a backlog of initiatives, allocating budget, running demand or capacity planning, handling constrained specialist teams, comparing "what if we prioritize X over Y" mixes, or reviewing a portfolio — even if they just ask "which of these projects should we do?"
 ---
 
 # Portfolio Choices and Capacity
 
 **Central question:** Given our strategy and constraints, what should we start, sequence, defer, or stop?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM): *strategic intent and value* plus *decisions and economic judgment*, at portfolio level. Human judgment sets strategy and authorizes investment; this skill makes the tradeoffs among feasible mixes visible.
+Part of Adaptive Intelligence PPM (AIPPM): *strategic intent and value* plus *decisions and economic judgment*, at portfolio level. Human judgment sets strategy and authorizes investment; this skill makes the tradeoffs among feasible mixes visible.
 
 ## When to use
 
@@ -66,7 +66,7 @@ Show arithmetic transparently and check units. Label each number observed, estim
 
 Uses **aipm-true-north** outcomes and **aipm-benefits-adoption** evidence; hands individual choices to **aipm-decision-brief**; flags cross-initiative exposure to **aipm-dependency-readiness**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

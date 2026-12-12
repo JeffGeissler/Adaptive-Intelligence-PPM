@@ -1,10 +1,10 @@
 ---
-title: "Managing Agent-Performed Work with AIPPM"
+title: "Managing Agent-Performed Work with Adaptive Intelligence PPM (AIPPM)"
 parent: Papers
 permalink: /papers/managing-agent-performed-work-with-aippm/
 ---
 
-# Managing Agent-Performed Work with AIPPM
+# Managing Agent-Performed Work with Adaptive Intelligence PPM (AIPPM)
 
 *Jeff Mitchell Geissler · Scale with Jeff · November 2026*
 

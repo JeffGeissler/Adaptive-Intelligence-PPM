@@ -1,13 +1,13 @@
 ---
 name: aipm-benefits-adoption
-description: AIPM Benefits and Adoption Review — assess whether delivery created the intended value by separating deployment, usage, behavior change, outcomes, and financial realization, and by including checking, correction, support, and recurring costs. Use whenever someone is reviewing a business case after launch, assessing a pilot or automation, validating claimed savings or ROI, doing benefits realization, or asking "did this actually pay off?" — even if they only share before-and-after numbers.
+description: AIPPM Benefits and Adoption Review — assess whether delivery created the intended value by separating deployment, usage, behavior change, outcomes, and financial realization, and by including checking, correction, support, and recurring costs. Use whenever someone is reviewing a business case after launch, assessing a pilot or automation, validating claimed savings or ROI, doing benefits realization, or asking "did this actually pay off?" — even if they only share before-and-after numbers.
 ---
 
 # Benefits and Adoption Review
 
 **Central question:** Did delivery create the intended value, and is that value likely to persist?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM): *strategic intent* plus *economic judgment*. Claimed benefits often stop at "deployed" or "time saved"; this skill follows the chain all the way to verified value and counts total workflow cost.
+Part of Adaptive Intelligence PPM (AIPPM): *strategic intent* plus *economic judgment*. Claimed benefits often stop at "deployed" or "time saved"; this skill follows the chain all the way to verified value and counts total workflow cost.
 
 ## When to use
 
@@ -57,7 +57,7 @@ Recommendation for the benefit owner: ___   Benefit owner: ___   Next review: __
 
 Uses **aipm-true-north** and **aipm-evidence-brief**; findings feed **aipm-applied-learning** and **aipm-portfolio-choices**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

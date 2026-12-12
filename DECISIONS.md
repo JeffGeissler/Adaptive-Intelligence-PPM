@@ -1,4 +1,4 @@
-# AIPM decisions
+# Adaptive Intelligence PPM (AIPPM) decisions
 
 ## D1: Separate skills, prefixed `aipm-` (2026-10-19)
 
@@ -6,7 +6,7 @@ All ten skills from the complementary-skills specification are separate, self-co
 
 ## D2: Shared rules embedded, overlap accepted (2026-10-19)
 
-Each `SKILL.md` repeats the "AIPM operating rules" block and summarizes the neighboring skills it hands off to. Many users will install only one skill, so some overlap is intentional. Trade-off: rule changes must be applied to every skill.
+Each `SKILL.md` repeats the "AIPPM operating rules" block and summarizes the neighboring skills it hands off to. Many users will install only one skill, so some overlap is intentional. Trade-off: rule changes must be applied to every skill.
 
 ## D3: Umbrella skill `aipm` (2026-10-19)
 

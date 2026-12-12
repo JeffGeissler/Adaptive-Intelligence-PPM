@@ -1,13 +1,13 @@
 ---
 name: aipm-break-the-mold
-description: AIPM Break the Mold — identify one consequential assumption or routine worth challenging and design the smallest bounded experiment to test an "uncomfortably different" change, with comparison, owner, time and cost caps, guardrails, and pre-agreed continue/pivot/stop/inconclusive criteria. Use whenever a familiar practice is underperforming, someone wants to try a new way of working, asks "what could we do differently?", proposes a pilot or trial, or wants to test a process change safely — even if they don't call it an experiment.
+description: AIPPM Break the Mold — identify one consequential assumption or routine worth challenging and design the smallest bounded experiment to test an "uncomfortably different" change, with comparison, owner, time and cost caps, guardrails, and pre-agreed continue/pivot/stop/inconclusive criteria. Use whenever a familiar practice is underperforming, someone wants to try a new way of working, asks "what could we do differently?", proposes a pilot or trial, or wants to test a process change safely — even if they don't call it an experiment.
 ---
 
 # Break the Mold: Experiment Design
 
 **Central question:** What is one uncomfortable change worth testing in service of our outcome?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline four: *adaptive delivery and learning*. *Uncomfortably* is intentional: the change should question a familiar practice, not make a cosmetic adjustment. **Purpose comes first:** question the outcome before challenging the practice. Doing something differently does not automatically mean doing it better, so the experiment is tied to the outcome and judged against evidence. The leader goes first, modeling the challenge before inviting the team.
+Part of Adaptive Intelligence PPM (AIPPM), discipline four: *adaptive delivery and learning*. *Uncomfortably* is intentional: the change should question a familiar practice, not make a cosmetic adjustment. **Purpose comes first:** question the outcome before challenging the practice. Doing something differently does not automatically mean doing it better, so the experiment is tied to the outcome and judged against evidence. The leader goes first, modeling the challenge before inviting the team.
 
 ## When to use
 
@@ -59,7 +59,7 @@ Pre-agreed review questions:
 
 Results go to **aipm-applied-learning**; scale-up goes to **aipm-decision-brief**. For the complete cycle (outcome → experiment → evaluation → lesson → decision), use the **aipm** umbrella skill.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

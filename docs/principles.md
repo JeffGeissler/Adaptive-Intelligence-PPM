@@ -2,7 +2,7 @@
 permalink: /principles/
 title: "True North, Stay on Target, Break the Mold"
 nav_order: 3
-description: "Three leadership principles at the heart of AIPPM."
+description: "Three leadership principles at the heart of Adaptive Intelligence PPM (AIPPM)."
 ---
 
 # True North, Stay on Target, and Break the Mold
@@ -11,7 +11,7 @@ description: "Three leadership principles at the heart of AIPPM."
 
 ## Summary
 
-Adaptive Intelligence Portfolio and Program Management (AIPPM) is an outcome-centered approach to leadership and delivery. It challenges leaders to keep reconnecting their teams' activities with the purpose those activities serve, while making room to question assumptions and experiment with better approaches.
+Adaptive Intelligence PPM (AIPPM) is an outcome-centered approach to leadership and delivery. It challenges leaders to keep reconnecting their teams' activities with the purpose those activities serve, while making room to question assumptions and experiment with better approaches.
 
 Three complementary principles carry that idea:
 

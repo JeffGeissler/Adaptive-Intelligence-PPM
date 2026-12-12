@@ -9,7 +9,7 @@ permalink: /papers/transforming-the-pmo-for-the-ai-era/
 
 *Jeff Mitchell Geissler · Scale with Jeff · November 2026*
 
-How to use AI to spot trouble early, test progress against customer outcomes and decide what to fund.
+How to use Adaptive Intelligence PPM (AIPPM) to spot trouble early, test progress against customer outcomes and decide what to fund.
 
 [Download the full white paper (PDF, 4.0 MB)]({{ "/assets/papers/transforming-the-pmo-for-the-ai-era.pdf" | relative_url }})
 

@@ -3,7 +3,7 @@ title: Minimum record template
 nav_order: 7
 ---
 
-# AIPPM reusable minimum record
+# Adaptive Intelligence PPM (AIPPM) reusable minimum record
 
 Adapted from the original October framework. These are logical information requirements, not a requirement for six tools; one shared document is often enough. Mark unknowns rather than filling them with invented facts, and label unconfirmed owners as *proposed*.
 

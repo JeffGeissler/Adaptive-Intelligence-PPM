@@ -9,6 +9,8 @@ permalink: /papers/
 
 Essays by Jeff Mitchell Geissler (*Scale with Jeff*) on program leadership, AI transformation, and business execution.
 
+Want to apply the Adaptive Intelligence PPM (AIPPM) framework with your team? Jeff runs workshops, advisory pilots and coaching at [scalewithjeff.com](https://scalewithjeff.com).
+
 ## AIPPM white papers
 
 [Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}) · November 2026
@@ -19,7 +21,7 @@ How PMO leaders can follow a customer outcome across programs and use the eviden
 
 How to delegate work to agents, set authority for each action, and verify what the receiving team can accept.
 
-## AIPM series
+## AIPPM series
 
 Republished here from [Substack](https://scalewithjeff.substack.com), where you can subscribe and comment.
 

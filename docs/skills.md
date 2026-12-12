@@ -4,7 +4,7 @@ nav_order: 4
 permalink: /skills/
 ---
 
-# AIPPM advisory AI skills
+# Adaptive Intelligence PPM (AIPPM) advisory AI skills
 
 Eleven reusable skills turn AIPPM into repeatable AI assistance across project, program, and portfolio management. A *skill* is a packaged set of instructions for a defined task: when to use it, what evidence it needs, how to reason, and what useful result to produce. Skills share the same operating rules. A host can assign them to collaborating agents; a skill file itself does not create an agent runtime.
 

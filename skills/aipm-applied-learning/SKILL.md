@@ -1,13 +1,13 @@
 ---
 name: aipm-applied-learning
-description: AIPM Applied Learning — turn experiment results, increment reviews, retrospectives, or post-mortems into contextual lessons linked to a concrete change in guidance, acceptance criteria, a decision, or the next test, with owner and review date. Use whenever someone finishes an experiment or pilot, runs a retrospective or lessons-learned session, asks "what should we do differently next time?", or is starting similar work and wants to check relevant prior lessons — even if they only paste results or retro notes.
+description: AIPPM Applied Learning — turn experiment results, increment reviews, retrospectives, or post-mortems into contextual lessons linked to a concrete change in guidance, acceptance criteria, a decision, or the next test, with owner and review date. Use whenever someone finishes an experiment or pilot, runs a retrospective or lessons-learned session, asks "what should we do differently next time?", or is starting similar work and wants to check relevant prior lessons — even if they only paste results or retro notes.
 ---
 
 # Applied Learning
 
 **Central question:** What did we learn, and where will it change the next decision or practice?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline six: *leadership and learning continuity*. A retrospective summary is incomplete until an accepted lesson has a practical application. The aim is learning that changes tomorrow's work, not a lessons archive.
+Part of Adaptive Intelligence PPM (AIPPM), discipline six: *leadership and learning continuity*. A retrospective summary is incomplete until an accepted lesson has a practical application. The aim is learning that changes tomorrow's work, not a lessons archive.
 
 ## When to use
 
@@ -57,7 +57,7 @@ Limitations and remaining uncertainty:
 
 Takes results from **aipm-break-the-mold** and **aipm-benefits-adoption**; proposes next tests back to **aipm-break-the-mold** and decisions to **aipm-decision-brief**. For a full experiment-to-decision run, use the **aipm** umbrella skill's adaptive cycle.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

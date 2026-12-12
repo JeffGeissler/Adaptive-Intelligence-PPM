@@ -110,7 +110,7 @@ $1.5M discretionary budget. Data Platform capacity: 3 FTE × 12 weeks = **36 per
 
 ## Embedded tensions
 
-| # | Tension | Where it lives | AIPM skill it demonstrates |
+| # | Tension | Where it lives | AIPPM skill it demonstrates |
 |---|---|---|---|
 | 1 | Charter states the target but no owner-signed outcome agreement; reopen rate has no Q2 baseline | scenario, GitHub outcome issue | True North |
 | 2 | RF-3: vendor "testing complete" vs 14/40 tests open vs a 14-day-old Green | vendor email, Jira, monday.com | Evidence Brief |

@@ -1,13 +1,13 @@
 ---
 name: aipm-stay-on-target
-description: AIPM Stay on Target — review whether a project's or program's activities, deliverables, and actual results are moving toward its intended outcome, and flag scope drift, activity-only reporting, unsupported links, and weakening assumptions. Use whenever someone says milestones are on time but wonders if it matters, asks "are we actually getting closer?", is reconsidering scope, suspects the team is busy but strategically disconnected, or runs a progress or outcome review — even without saying "alignment".
+description: AIPPM Stay on Target — review whether a project's or program's activities, deliverables, and actual results are moving toward its intended outcome, and flag scope drift, activity-only reporting, unsupported links, and weakening assumptions. Use whenever someone says milestones are on time but wonders if it matters, asks "are we actually getting closer?", is reconsidering scope, suspects the team is busy but strategically disconnected, or runs a progress or outcome review — even without saying "alignment".
 ---
 
 # Stay on Target: Alignment Review
 
 **Central question:** Are our decisions, activities, and results actually moving us toward the intended outcome?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM): *strategic intent* plus *evidence*. Stay on Target is a recurring discipline, not a one-time planning check. It keeps teams from mistaking adherence to a method for achievement of a purpose. The destination stays visible while the route stays adaptable.
+Part of Adaptive Intelligence PPM (AIPPM): *strategic intent* plus *evidence*. Stay on Target is a recurring discipline, not a one-time planning check. It keeps teams from mistaking adherence to a method for achievement of a purpose. The destination stays visible while the route stays adaptable.
 
 ## When to use
 
@@ -52,7 +52,7 @@ Uncertainty and what evidence would change this assessment:
 
 Needs **aipm-true-north** and **aipm-evidence-brief**; redirect decisions go to **aipm-decision-brief**; a promising alternative approach goes to **aipm-break-the-mold**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

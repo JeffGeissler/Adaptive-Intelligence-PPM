@@ -1,10 +1,12 @@
-# AIPM: Adaptive Intelligence for Portfolio, Program, and Project Management
+# Adaptive Intelligence PPM (AIPPM)
+
+Adaptive Intelligence Portfolio and Program Management
 
 An outcome-centered framework for **portfolio, program, and project management**, with companion **AI skills** that help leaders examine evidence, challenge assumptions, and adapt.
 
 > **Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.**
 
-By **Jeff Mitchell Geissler** · *Scale with Jeff* · [Substack](https://scalewithjeff.substack.com) · [Medium](https://medium.com/@ccrhyyww) · [Website](https://jeffgeissler.github.io/Adaptive-Intelligence-PPM/)
+By **Jeff Mitchell Geissler** · *Scale with Jeff* · [Substack](https://scalewithjeff.substack.com) · [Medium](https://medium.com/@ccrhyyww) · [Framework site](https://jeffgeissler.github.io/Adaptive-Intelligence-PPM/) · [Work with Jeff](https://scalewithjeff.com)
 
 ## What's here
 
@@ -20,7 +22,7 @@ By **Jeff Mitchell Geissler** · *Scale with Jeff* · [Substack](https://scalewi
 
 | Skill | Central question | Produces |
 |---|---|---|
-| [`aipm`](skills/aipm/SKILL.md) | Which AIPM help does this need? *(umbrella: routes and runs cycles)* | Routing and end-to-end cycles |
+| [`aipm`](skills/aipm/SKILL.md) | Which AIPPM help does this need? *(umbrella: routes and runs cycles)* | Routing and end-to-end cycles |
 | [`aipm-true-north`](skills/aipm-true-north/SKILL.md) | What are we trying to accomplish, for whom, and why now? | Outcome agreement |
 | [`aipm-portfolio-choices`](skills/aipm-portfolio-choices/SKILL.md) | What should we start, sequence, defer, or stop? | Scenario comparison |
 | [`aipm-evidence-brief`](skills/aipm-evidence-brief/SKILL.md) | What do we know, what changed, what is disputed? | Evidence brief |
@@ -52,10 +54,10 @@ Alternatively, open the cloned repo in Claude Code to use the skills only there.
 
 ## Status
 
-AIPM is a working framework (v1.0, October 2026). The skills are proposed specifications: advisory only, with no code, connectors, or execution capabilities. No field validation or effectiveness claims are made yet. Feedback through issues is welcome.
+AIPPM is a working framework (v1.0, October 2026). The skills are proposed specifications: advisory only, with no code, connectors, or execution capabilities. No field validation or effectiveness claims are made yet. Feedback through issues is welcome.
 
 The [November 2 review](docs/framework-review-2026-11-02.md) records how the October 31 essay informs the cross-source skill revision. Synthetic interactions and [comparative evaluation criteria](evals/cross-source-portfolio.md) are prepared; live behavioral and efficiency comparisons remain pending.
 
 ## License
 
-[CC BY-NC 4.0](LICENSE) © 2026 Jeff Mitchell Geissler. You may share and adapt the material with attribution for non-commercial purposes. For commercial licensing, workshops, or speaking, contact the author via [Substack](https://scalewithjeff.substack.com).
+[CC BY-NC 4.0](LICENSE) © 2026 Jeff Mitchell Geissler. You may share and adapt the material with attribution for non-commercial purposes. For [commercial use](https://scalewithjeff.com/#contact), [workshops](https://scalewithjeff.com/?topic=workshop&offer=intro#contact), or [speaking](https://scalewithjeff.com/?topic=speaking#contact), contact Jeff at Scale with Jeff.

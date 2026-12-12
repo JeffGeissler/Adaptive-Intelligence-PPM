@@ -1,13 +1,13 @@
 ---
 name: aipm-evidence-brief
-description: AIPM Evidence Brief — synthesize fragmented project, program, or portfolio records (tracker exports, financials, status reports, supplier updates, customer feedback, prior snapshots) into a traceable brief of what we know, what changed, what conflicts, and what is missing. Use whenever someone is preparing for a review or steering committee, asks "what changed since last time?", needs a status synthesis, wants conflicting reports reconciled, or needs evidence assembled for a management question — even if they just say "summarize these updates".
+description: AIPPM Evidence Brief — synthesize fragmented project, program, or portfolio records (tracker exports, financials, status reports, supplier updates, customer feedback, prior snapshots) into a traceable brief of what we know, what changed, what conflicts, and what is missing. Use whenever someone is preparing for a review or steering committee, asks "what changed since last time?", needs a status synthesis, wants conflicting reports reconciled, or needs evidence assembled for a management question — even if they just say "summarize these updates".
 ---
 
 # Evidence Brief
 
 **Central question:** What do we know, what changed, and what remains disputed?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline two: *evidence and shared understanding*. The aim is that a reviewer can trace and challenge the basis of every material conclusion, rather than receive one reassuring summary.
+Part of Adaptive Intelligence PPM (AIPPM), discipline two: *evidence and shared understanding*. The aim is that a reviewer can trace and challenge the basis of every material conclusion, rather than receive one reassuring summary.
 
 ## When to use
 
@@ -73,7 +73,7 @@ Implication for the pending decision:
 
 Supplies evidence to **aipm-stay-on-target**, **aipm-decision-brief**, **aipm-dependency-readiness**, and **aipm-benefits-adoption**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

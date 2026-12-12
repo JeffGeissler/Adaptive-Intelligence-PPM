@@ -1,13 +1,13 @@
 ---
 name: aipm-true-north
-description: AIPM True North — turn a strategy, initiative proposal, project charter, or ambiguous request into a measurable outcome agreement (beneficiary, measure, baseline, target, observation window, owner, guardrails, exclusions). Use whenever someone is initiating a project, program, or portfolio initiative, asks "what are we actually trying to accomplish?", needs success criteria or OKR-style outcomes, or wants to separate outputs and activity from outcomes and value — even if they don't say "True North".
+description: AIPPM True North — turn a strategy, initiative proposal, project charter, or ambiguous request into a measurable outcome agreement (beneficiary, measure, baseline, target, observation window, owner, guardrails, exclusions). Use whenever someone is initiating a project, program, or portfolio initiative, asks "what are we actually trying to accomplish?", needs success criteria or OKR-style outcomes, or wants to separate outputs and activity from outcomes and value — even if they don't say "True North".
 ---
 
 # True North: Strategy to Outcomes
 
 **Central question:** What are we trying to accomplish, for whom, and why now?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline one: *strategic intent and value*. Human judgment establishes purpose and accepts responsibility; this skill helps people state that purpose clearly enough to test progress against it. The outcome agreement it produces is the anchor most other AIPM skills depend on.
+Part of Adaptive Intelligence PPM (AIPPM), discipline one: *strategic intent and value*. Human judgment establishes purpose and accepts responsibility; this skill helps people state that purpose clearly enough to test progress against it. The outcome agreement it produces is the anchor most other AIPPM skills depend on.
 
 ## When to use
 
@@ -59,7 +59,7 @@ Open questions that could change this agreement (max ~5):
 
 Feeds **aipm-evidence-brief** (baseline evidence), **aipm-stay-on-target** (alignment reviews), **aipm-break-the-mold** (experiments), and **aipm-benefits-adoption** (realized value).
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

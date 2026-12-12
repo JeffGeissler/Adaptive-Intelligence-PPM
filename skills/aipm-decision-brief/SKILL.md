@@ -1,13 +1,13 @@
 ---
 name: aipm-decision-brief
-description: AIPM Decision Brief — convert status reports, stalled issues, or investment requests into decision-ready briefs naming the decision owner, required date, options (including waiting or doing nothing), tradeoffs, economics, reversibility, and a recommendation kept separate from its evidence. Use whenever someone needs leadership to make a call, asks "what decisions do we need this week?", has an issue stuck in escalation, wants to turn a status report into asks, or needs an investment or go/no-go framed — even if they don't say "decision brief".
+description: AIPPM Decision Brief — convert status reports, stalled issues, or investment requests into decision-ready briefs naming the decision owner, required date, options (including waiting or doing nothing), tradeoffs, economics, reversibility, and a recommendation kept separate from its evidence. Use whenever someone needs leadership to make a call, asks "what decisions do we need this week?", has an issue stuck in escalation, wants to turn a status report into asks, or needs an investment or go/no-go framed — even if they don't say "decision brief".
 ---
 
 # Decision Brief
 
 **Central question:** Who needs to choose what, by when, and with which tradeoffs?
 
-Part of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM), discipline five: *decisions and economic judgment*. Status reports describe; decision briefs enable action. A good brief also lets someone later review whether the reasoning held.
+Part of Adaptive Intelligence PPM (AIPPM), discipline five: *decisions and economic judgment*. Status reports describe; decision briefs enable action. A good brief also lets someone later review whether the reasoning held.
 
 ## When to use
 
@@ -58,7 +58,7 @@ Follow-through: actions, owners, next review date:
 
 Uses **aipm-evidence-brief**, **aipm-dependency-readiness**, and **aipm-portfolio-choices**; outcomes of decisions feed **aipm-applied-learning**.
 
-## AIPM operating rules
+## AIPPM operating rules
 
 - Anchor to an outcome and a pending decision or useful action.
 - Use the minimum relevant, permitted evidence; keep reference, observation date, scope, and limitations.

@@ -1,8 +1,8 @@
 > **Fictional demo data.** Lumen Ridge Outfitters, its people, its vendors (including HelixDesk), and every number in this folder are synthetic. Any resemblance to real organizations or people is coincidental.
 
-# AIPM demo kit: Resolve Faster
+# Adaptive Intelligence PPM (AIPPM) demo kit: Resolve Faster
 
-A ready-made, deliberately messy data set for showing the AIPM skills on realistic project, program, and portfolio records. The records are spread across Jira, monday.com, GitHub, and a set of documents, with contradictions, gaps, and pressure built in. Each embedded tension exercises one skill.
+A ready-made, deliberately messy data set for showing the AIPPM skills on realistic project, program, and portfolio records. The records are spread across Jira, monday.com, GitHub, and a set of documents, with contradictions, gaps, and pressure built in. Each embedded tension exercises one skill.
 
 ## The scenario in one page
 
@@ -36,7 +36,7 @@ The [November 2 supplied-file rehearsal](multi-agent-rehearsal-2026-11-02.md) re
 |---|---|---|
 | **monday.com** | Portfolio candidates and the executive status board | [monday/](monday/) |
 | **Jira** | Delivery backlog, RF-3 test tracker, risks, dependencies, E-07 tasks | [jira/](jira/) |
-| **GitHub** | AIPM records as issues created from issue forms, on a Project board | [github/](github/) |
+| **GitHub** | AIPPM records as issues created from issue forms, on a Project board | [github/](github/) |
 | **documents/** | What would live in SharePoint: status deck notes, vendor email, business case, experiment results, steering memo, retro notes, finance guidance | [documents/](documents/) |
 
 **SharePoint is deferred.** The documents are Markdown files in `documents/` for now. Attach them to the conversation directly.

@@ -1,17 +1,17 @@
 ---
 permalink: /framework/
-title: AIPPM framework
+title: "Adaptive Intelligence PPM (AIPPM) Framework"
 nav_order: 2
 description: "How a PMO uses human judgment and AI to turn delivery signals into decisions across teams, programs, and portfolios."
 ---
 
-# Adaptive Intelligence Portfolio and Program Management
+# Adaptive Intelligence PPM (AIPPM)
 
 *Jeff Mitchell Geissler · Scale with Jeff · November 2026*
 
 A customer calls on Friday to ask when they can get started. The setup ticket was closed on Tuesday. At the next portfolio review, which team’s report would explain those three days? And if the sponsor can expand only one onboarding pilot, what would help them choose?
 
-**Adaptive Intelligence Portfolio and Program Management (AIPPM)** gives the PMO a way to answer. Start with the outcome the customer should experience. Use AI to assemble the records across teams. Ask the people who did the work to explain what happened. Bring the resulting choice to someone with authority to act, then return to the customer’s experience to see what changed.
+**AIPPM** gives the PMO a way to answer. Start with the outcome the customer should experience. Use AI to assemble the records across teams. Ask the people who did the work to explain what happened. Bring the resulting choice to someone with authority to act, then return to the customer’s experience to see what changed.
 
 ## AIPPM at a glance
 
