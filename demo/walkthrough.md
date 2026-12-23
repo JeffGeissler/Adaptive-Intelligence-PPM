@@ -1,8 +1,8 @@
 > **Fictional demo data.** Lumen Ridge Outfitters, its people, its vendors, and every number below are synthetic.
 
-# Speaker walkthrough: AIPM skills on Resolve Faster
+# Speaker walkthrough: AIPPM skills on Resolve Faster
 
-Use this script to show each AIPM skill working on the messy records in this folder. The demo date is **Monday 2026-10-19**; tell the model so if it asks. Paths are relative to `demo/`.
+Use this script to show each AIPPM skill working on the messy records in this folder. The demo date is **Monday 2026-10-19**; tell the model so if it asks. Paths are relative to `demo/`.
 
 **Before you start**
 - Install the skills (see the repository README) so Claude can find `aipm` and the ten `aipm-*` skills.
@@ -28,7 +28,7 @@ Backup if time is short: skip the umbrella segment and open with True North.
 
 ---
 
-## 0. AIPM umbrella (`aipm`)
+## 0. AIPPM umbrella (`aipm`)
 
 **Supply:** `documents/2026-10-05-status-deck-notes.md`, `documents/2026-10-14-helixdesk-vendor-update.md`, `monday/program-status-board.csv`
 

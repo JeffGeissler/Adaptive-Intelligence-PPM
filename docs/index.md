@@ -5,12 +5,12 @@ description: "AIPPM: an outcome-centered framework and AI skills for portfolio, 
 permalink: /
 ---
 
-# Adaptive Intelligence Portfolio and Program Management
+# Adaptive Intelligence PPM
 {: .fs-8 }
 
 Three pilots meet their targets. The sponsor can fund one. Which investment will help customers get up and running sooner?
 
-Adaptive Intelligence Portfolio and Program Management (AIPPM) helps a PMO answer that question. AI can assemble a timeline from an application, a setup ticket, and a support request. The people who handled the work can explain why a customer was still waiting after setup was marked complete. Together they give the sponsor evidence for a decision and a way to check what changed.
+Adaptive Intelligence PPM (AIPPM) helps a PMO answer that question. AI can assemble a timeline from an application, a setup ticket, and a support request. The people who handled the work can explain why a customer was still waiting after setup was marked complete. Together they give the sponsor evidence for a decision and a way to check what changed.
 
 [Transforming the PMO for the AI Era]({{ "/papers/transforming-the-pmo-for-the-ai-era/" | relative_url }}){: .btn .btn-primary .mr-2 }
 [Managing Agent-Performed Work with AIPPM]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}){: .btn }
@@ -45,12 +45,12 @@ These are ongoing capabilities, not sequential gates.
 
 | Discipline | Leadership question |
 |---|---|
-| Strategic intent | What should improve, for whom, and why now? |
-| Shared evidence | What do we know, how current is it, and what conflicts? |
-| Risk readiness | What threatens the outcome, and when must we respond? |
-| Adaptive delivery | What is the next useful increment or experiment? |
-| Decision economics | Who must choose, by when, with what tradeoffs? |
-| Learning continuity | How does today's learning change tomorrow's work? |
+| Strategic Intent | What should improve, for whom, and why now? |
+| Shared Evidence | What do we know, how current is it, and what conflicts? |
+| Risk Readiness | What threatens the outcome, and when must we respond? |
+| Adaptive Delivery | What is the next useful increment or experiment? |
+| Decision Economics | Who must choose, by when, with what tradeoffs? |
+| Learning Continuity | How does today's learning change tomorrow's work? |
 
 ## About
 

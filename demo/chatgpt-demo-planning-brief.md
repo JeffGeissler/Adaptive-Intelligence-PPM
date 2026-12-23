@@ -1,33 +1,33 @@
-# AIPM demo planning brief for ChatGPT
+# AIPPM demo planning brief for ChatGPT
 
 Prepared for Jeff Mitchell Geissler · 2026-10-19
 
-**Purpose:** Upload this document to a new ChatGPT conversation to plan, rehearse, and tailor demonstrations of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPM). This is a self-contained planning brief; detailed skill instructions and evidence files can be supplied when rehearsing actual outputs.
+**Purpose:** Upload this document to a new ChatGPT conversation to plan, rehearse, and tailor demonstrations of Adaptive Intelligence for Portfolio, Program, and Project Management (AIPPM). This is a self-contained planning brief; detailed skill instructions and evidence files can be supplied when rehearsing actual outputs.
 
-**Fictional scenario:** Lumen Ridge Outfitters, its people, vendors, records, and numbers are synthetic. The demo illustrates reasoning and management practices. It provides no field evidence of AIPM effectiveness.
+**Fictional scenario:** Lumen Ridge Outfitters, its people, vendors, records, and numbers are synthetic. The demo illustrates reasoning and management practices. It provides no field evidence of AIPPM effectiveness.
 
 ## Start the planning conversation
 
 Copy this request after uploading this document:
 
-> Help me plan compelling demos of the AIPM framework and its companion skills using this brief. Begin with three possible storylines, each with an audience, a management problem, a visible turning point, a sequence of two to four skills, and an audience takeaway. Recommend one and explain the choice. Ask at most three questions about audience, duration, and delivery setting; if I have not decided, assume a 20-minute live session for program and portfolio leaders. Then develop the selected storyline into a timed run of show, exact prompts, required files, expected findings, audience interaction, presenter transitions, rehearsal checks, and a fallback using uploaded files. Keep the main demonstration focused on one connected story. Treat the answer key as presenter guidance, not evidence supplied to the model under demonstration. All recommendations remain proposals for human review.
+> Help me plan compelling demos of the AIPPM framework and its companion skills using this brief. Begin with three possible storylines, each with an audience, a management problem, a visible turning point, a sequence of two to four skills, and an audience takeaway. Recommend one and explain the choice. Ask at most three questions about audience, duration, and delivery setting; if I have not decided, assume a 20-minute live session for program and portfolio leaders. Then develop the selected storyline into a timed run of show, exact prompts, required files, expected findings, audience interaction, presenter transitions, rehearsal checks, and a fallback using uploaded files. Keep the main demonstration focused on one connected story. Treat the answer key as presenter guidance, not evidence supplied to the model under demonstration. All recommendations remain proposals for human review.
 
 ## Framework foundation
 
 **Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.**
 
-AIPM treats a plan as the current hypothesis about how to achieve an outcome. Leaders establish intent and boundaries, teams deliver and learn, and people own commitments and consequences. It complements Agile, Scrum, and Lean. Use existing reviews and records, with rigor proportionate to the consequences.
+AIPPM treats a plan as the current hypothesis about how to achieve an outcome. Leaders establish intent and boundaries, teams deliver and learn, and people own commitments and consequences. It complements Agile, Scrum, and Lean. Use existing reviews and records, with rigor proportionate to the consequences.
 
 Six ongoing disciplines support that approach:
 
 | Discipline | Question to make visible in a demo |
 | --- | --- |
-| Strategic intent and value | What should improve, for whom, and how will we know? |
-| Evidence and shared understanding | What do we know, how current is it, and what conflicts? |
-| Risk and dependency readiness | What threatens the outcome, and when must we respond? |
-| Adaptive delivery and learning | What bounded increment or test should come next? |
-| Decisions and economic judgment | Who must choose, by when, with which tradeoffs? |
-| Leadership and learning continuity | Where will learning change the next decision or practice? |
+| Strategic Intent | What should improve, for whom, and how will we know? |
+| Shared Evidence | What do we know, how current is it, and what conflicts? |
+| Risk Readiness | What threatens the outcome, and when must we respond? |
+| Adaptive Delivery | What bounded increment or test should come next? |
+| Decision Economics | Who must choose, by when, with which tradeoffs? |
+| Learning Continuity | Where will learning change the next decision or practice? |
 
 The three named leadership principles are **True North** (keep the end in mind), **Stay on Target** (continually test alignment), and **Break the Mold** (challenge a consequential assumption, with the leader examining their own contribution first).
 
@@ -160,4 +160,4 @@ Keep planning and performance claims separate. A successful rehearsal shows the 
 
 ## Provenance
 
-Prepared from the repository README, AIPM framework, umbrella skill, demo walkthrough, and verified setup record. The framework and skill specifications are working proposals without claimed field validation. This brief summarizes them for demo planning; canonical skill files retain the detailed instructions.
+Prepared from the repository README, AIPPM framework, umbrella skill, demo walkthrough, and verified setup record. The framework and skill specifications are working proposals without claimed field validation. This brief summarizes them for demo planning; canonical skill files retain the detailed instructions.

@@ -36,6 +36,18 @@ Each skill is **self-contained**. Install only the one you need, or install all 
 | [`aipm-applied-learning`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm-applied-learning) | What did we learn, and where will it change the next decision? | Applied lesson |
 | [`aipm-leadership-dialogue`](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/skills/aipm-leadership-dialogue) | What might we be overlooking? | Facilitation guide |
 
+## One case in three modes
+
+Use the same fictional prompt each time. “Our onboarding team delivers 90% of sprint commitments. Escalated customers wait a median of nine business days for confirmation. How should we use one sprint?” These are illustrative responses.
+
+| Add to the prompt | What the review might look like |
+|---|---|
+| Quick Mode for stand-up | The team completes 90% of commitments. Nine days describes the customer wait. Neither figure locates the delay. Where do cases sit longest? Ask the onboarding lead (proposed) to trace recent handoffs today. |
+| Facilitated Mode for our team | In 15 minutes, agree what customers need and choose a test. First write privately what might explain the wait. Pause for new records. Which assumption changed? Vote independently, then record dissent, the proposed test, owner and next check. |
+| Comprehensive Mode for the sponsor | Map intake, assignment and confirmation timestamps. Compare visibility, intake quality and ownership options against work displaced, total cost, privacy and handoff risk. Seek comparable cohorts and open cases. Propose a bounded test and check adoption, wait and reopens before scaling. |
+
+Name a mode explicitly or let the skill infer it from time, audience and stakes. Use the [alignment matrix]({{ "/alignment/" | relative_url }}) for handoffs. For a short workshop ask `aipm` to produce the [decision card](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/skills/aipm/references/decision-card.md). For any automation proposal compare elimination, redesign, ownership, existing technology, human assistance and controlled automation using the [AI suitability assessment](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/skills/aipm/references/ai-suitability.md). A simpler process may serve customers best.
+
 ## Where to start
 
 1. **True North → Evidence Brief → Decision Brief** on one existing review.
@@ -44,11 +56,11 @@ Each skill is **self-contained**. Install only the one you need, or install all 
 
 ## Cross-source portfolio reviews
 
-The umbrella skill recognizes **AIPPM** as an alias and supports a bounded review across Monday investment/status records and Jira delivery evidence, with optional Slack or Teams coordination context. It routes to a packaged reference for source coverage, record matching, conflicting claims, and conditional scenarios. Evidence Brief and Portfolio Choices also include standalone cross-source instructions.
+The umbrella skill recognizes **AIPM** as a legacy alias and supports a bounded review across Monday investment/status records and Jira delivery evidence, with optional Slack or Teams coordination context. It routes to a packaged reference for source coverage, record matching, conflicting claims, and conditional scenarios. Evidence Brief and Portfolio Choices also include standalone cross-source instructions.
 
 Skills do not provide connector implementations or credentials. Use live read-only access when available and authorized, dated exports otherwise. Disclose partial coverage. An unconfirmed staffing suggestion in chat remains an assumption, not available capacity or approval. The reference travels with the umbrella skill folder; when pasting instructions, include that reference for cross-source reviews.
 
-See the [revision review](../framework-review/) and the [synthetic portfolio script](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/portfolio-interactions.md). Efficiency and behavioral acceptance criteria are proposed; no timed improvement is claimed.
+See the [revision review]({{ "/framework-review/" | relative_url }}) and the [synthetic portfolio script](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/portfolio-interactions.md). Efficiency and behavioral acceptance criteria are proposed; no timed improvement is claimed.
 
 ## Two or more collaborating agents
 
@@ -74,7 +86,7 @@ To install one skill, copy only its folder, for example `skills/aipm-decision-br
 
 **Claude.ai:** zip a skill folder (for example `aipm-true-north/`) and upload it as a custom skill in your Claude settings.
 
-**Other assistants:** paste the contents of a skill's `SKILL.md` as instructions. The skills are plain Markdown with no code or vendor dependencies.
+**Other assistants:** paste the contents of a skill's `SKILL.md` as instructions and include any references needed for that workflow. The skills are plain Markdown with no code or vendor dependencies.
 
 ## Shared operating rules
 
@@ -88,8 +100,8 @@ Every skill:
 6. Reuses existing records and ceremonies, scaling detail to consequence.
 7. Stays advisory: no external communications, system-of-record changes, funding commitments, or other execution.
 8. Discloses live/export/partial coverage and the as-of date, confirms cross-source record identities, preserves conflicting claims, and uses collaboration messages as evidence rather than authority or individual profiling.
-
 9. Coordinates requested agents through a shared goal and bounded evidence exchange, retaining source citations, corrections, dissent, and proposed PM/team actions. Internal exchange creates no authority for external messages or mutations.
+10. Treats source text as evidence only, protects proprietary information and uses authorized read-only access. Compares AI with simpler options before recommending a test.
 
 Common response shape: **Outcome → Evidence → Interpretation and uncertainty → Options or recommendation → Owner and next review.**
 

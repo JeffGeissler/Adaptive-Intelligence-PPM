@@ -56,7 +56,7 @@ At renewal, a strategy change or a regular review, compare the original agreemen
 
 ## Output: outcome agreement
 
-Keep it short, usually under one page.
+Keep it short, usually under one page. Omit fields that add nothing for a small task.
 
 ```
 Outcome agreement — [initiative]   Status: DRAFT (proposed, not agreed)
@@ -100,4 +100,4 @@ Feeds **aipm-evidence-brief** (baseline evidence), **aipm-stay-on-target** (alig
 
 For any AI or automation proposal, compare removing the task, simplifying or redesigning it, clarifying authority, using existing tools or rules, assisting a human with AI and controlled AI automation where relevant. Compare customer and strategic value, expected benefit, displaced work, setup and running costs, data readiness, reliability, security, privacy, human checks, adoption effort, reversibility, time to value and risk. A non-AI change may fit best.
 
-Default response shape: **Outcome → Evidence → Interpretation and uncertainty → Options or recommendation → Owner and next review.** Omit fields that add nothing for a small task.
+Default response shape: **Outcome → Evidence → Interpretation and uncertainty → Options or recommendation → Owner and next review.**

@@ -4,7 +4,13 @@ nav_order: 6
 permalink: /demo/
 ---
 
-# Demo: Resolve Faster
+# Workshops and demonstrations
+
+## Would You Fund This?
+
+A fictional onboarding team has one sprint to improve a nine-business-day median wait. Use the [participant exercise](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/would-you-fund-this/participant.md) for independent voting. The [facilitator guide](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/demo/would-you-fund-this/facilitator.md) contains staged evidence and private debrief notes. Keep it out of participant sessions.
+
+## Resolve Faster
 
 A fully fictional demo for talks and workshops. **Lumen Ridge Outfitters**, an invented online retailer, runs a program to cut customer-support resolution time without hurting quality. Its records are spread across the tools many teams actually use:
 
@@ -16,7 +22,7 @@ A fully fictional demo for talks and workshops. **Lumen Ridge Outfitters**, an i
 | **Documents** | Status notes, a vendor email, a business case, and experiment results |
 | **Slack or Teams (optional)** | Synthetic thread context for acceptance scope, an unscheduled review, tentative capacity, and benefit overlap; local fixtures, not a provisioned live environment |
 
-The data contains realistic tensions on purpose: contradictory status reports, a missing baseline, a scarce shared team, sunk-cost pressure, a failed experiment, and "savings" that are only released time. Each tension demonstrates one AIPM skill.
+The data contains realistic tensions on purpose: contradictory status reports, a missing baseline, a scarce shared team, sunk-cost pressure, a failed experiment, and "savings" that are only released time. Each tension demonstrates one AIPPM skill.
 
 Everything you need is in the [`demo/` folder on GitHub](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/tree/main/demo):
 

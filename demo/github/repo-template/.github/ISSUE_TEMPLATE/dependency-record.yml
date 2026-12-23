@@ -1,4 +1,4 @@
-# Fictional demo: AIPM dependency/exposure record form (aipm-dependency-readiness). All example content is synthetic.
+# Fictional demo: AIPPM dependency/exposure record form (aipm-dependency-readiness). All example content is synthetic.
 name: Dependency record
 description: Record one risk, issue, or blocker with demonstrated readiness, response deadline, fallback, and owner.
 title: "[Dependency] "

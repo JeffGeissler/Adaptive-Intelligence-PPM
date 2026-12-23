@@ -19,7 +19,7 @@ How PMO leaders can follow a customer outcome across programs and use the eviden
 
 How to delegate work to agents, set authority for each action, and verify what the receiving team can accept.
 
-## AIPM series
+## AIPPM series
 
 Republished here from [Substack](https://scalewithjeff.substack.com), where you can subscribe and comment.
 
