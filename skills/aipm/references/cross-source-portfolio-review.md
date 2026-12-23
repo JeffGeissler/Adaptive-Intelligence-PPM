@@ -59,3 +59,7 @@ If asked to communicate the result, prepare a draft in the conversation; sending
 ## Demonstrate efficiency honestly
 
 Ask what current preparation or reporting this review would replace or simplify. Measure retrieval, analysis, verification, correction, and meeting effort separately, then compare total human time and elapsed time on equivalent tasks. Record tooling cost, material errors, missed concerns, unsupported warnings, and reviewer usefulness. Faster text generation alone is not portfolio value. Released time is capacity until a budget effect is verified. For forecasts retain dated assumptions and compare with later outcomes; synthesis alone does not prove predictive accuracy.
+
+## From scenarios to a workshop
+
+For AI or automation investments, run the [suitability comparison](ai-suitability.md) against the same dated evidence and capacity limits. In Facilitated Mode keep unreleased sources, recommendations and conditional rankings out of participant materials. After independent reassessment, transfer the choice to a [decision card](decision-card.md) and retain the source map.

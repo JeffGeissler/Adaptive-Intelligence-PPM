@@ -105,3 +105,7 @@ Next review, triggers, and closure evidence:
 ```
 
 Count retrieval, exchange, duplicated work, reconciliation, human verification, and correction in efficiency measurement. A multi-agent process may be slower or more expensive. Compare accuracy and total effort with a single-agent approach before claiming added value.
+
+## Progressive evidence in Facilitated Mode
+
+The coordinator assigns a round ID and releases only evidence available to participants in that round. Keep facilitator notes and unreleased findings outside shared packets. Preserve earlier findings when evidence changes. After independent votes, carry corrections and unresolved dissent into the Decision Evolution Record. Never simulate human votes as actual input.
