@@ -1,4 +1,4 @@
-# AIPM decisions
+# AIPPM decisions
 
 ## D1: Separate skills, prefixed `aipm-` (2026-10-19)
 
@@ -6,7 +6,7 @@ All ten skills from the complementary-skills specification are separate, self-co
 
 ## D2: Shared rules embedded, overlap accepted (2026-10-19)
 
-Each `SKILL.md` repeats the "AIPM operating rules" block and summarizes the neighboring skills it hands off to. Many users will install only one skill, so some overlap is intentional. Trade-off: rule changes must be applied to every skill.
+Each `SKILL.md` repeats the "AIPPM operating rules" block and summarizes the neighboring skills it hands off to. Many users will install only one skill, so some overlap is intentional. Trade-off: rule changes must be applied to every skill.
 
 ## D3: Umbrella skill `aipm` (2026-10-19)
 
@@ -43,6 +43,10 @@ Provide optional Slack/Teams message fixtures and a portfolio interaction script
 When requested and supported by the host, two or more actual agents may gather permitted source slices and exchange cited evidence, challenges, corrections, and unresolved findings within the same authorized review context. The coordinator consolidates one goal-led risk/issue/blocker assessment and proposed actions needed from PM, team, and decision owners. Default to two complementary roles; add specialists only for distinct needs, with bounded rounds and disclosed failures.
 
 This explicitly permits internal agent evidence exchange; D4 continues to prohibit external communications, source-system mutations, and funding commitments. Agents cannot approve each other's proposed human actions. Skills specify the protocol, not a runtime or new connector permissions. See [coordination protocol](skills/aipm/references/multi-agent-review.md), [demo](demo/multi-agent-review.md), and [acceptance map](evals/multi-agent-review.md). Multi-agent efficiency and live reliability are unproven.
+
+## D11 — Adaptive Intelligence PPM v1.1 (2026-12-23)
+
+AIPPM is the public abbreviation. Keep AIPM as a legacy alias, all eleven folder names, integration identifiers and relative discovery links. Each standalone skill carries the mode contract and a short suitability check. The umbrella packages the full comparison and decision card. Reuse existing review records and distinguish votes from decisions, approval and authority to act. D4 and D10 still apply. Keep staged evidence separate from participant materials and evaluate reasoning even when a preference stays the same.
 
 ## Open
 

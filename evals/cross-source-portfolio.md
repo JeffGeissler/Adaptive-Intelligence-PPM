@@ -24,8 +24,8 @@ These criteria assess outputs and observable retrieval behavior, not exact wordi
 Agree scope and thresholds before timed runs. Compare:
 
 1. Manual analyst preparation using the same raw packet and output requirements.
-2. General AI assistance without AIPM skill instructions.
-3. AIPM skill-guided assistance with the same underlying model, tools, packet, and output requirements as condition 2.
+2. General AI assistance without AIPPM skill instructions.
+3. AIPPM skill-guided assistance with the same underlying model, tools, packet, and output requirements as condition 2.
 
 Use fresh sessions and comparable reviewers. Counterbalance order or use equivalent synthetic packet variants to limit answer-learning effects. Match retrieval permissions, tool availability, date cutoff, and access conditions; do not compare a cached packet with a cold live search without reporting the difference. Blind the output reviewer to condition where practical. For an initial small sample, report every run and its limitations; do not claim statistical or causal certainty.
 
@@ -50,5 +50,5 @@ Efficiency formula: `(manual human minutes − skill-guided human minutes) / man
 - Independent behavioral runs: not run.
 - Live Monday + Jira integration check for this revision: not run; October 19 verification is historical.
 - Slack/Teams connection and environment: not verified or provisioned.
-- Timed manual/general-AI/AIPM comparison: not run.
+- Timed manual/general-AI/AIPPM comparison: not run.
 - Forecast calibration and real portfolio outcomes: not evaluated.

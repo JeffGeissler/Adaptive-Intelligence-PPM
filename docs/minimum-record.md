@@ -22,6 +22,8 @@ Adapted from the original October framework. These are logical information requi
 | Continue, pivot, stop, or explicitly inconclusive: | aipm-applied-learning |
 | Applied lesson, action owner, and review date: | aipm-applied-learning |
 
+For a five-minute draft, start with the [six-discipline decision card](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/skills/aipm/references/decision-card.md). When new evidence arrives, append the original and updated reasoning using the [Decision Evolution Record](https://github.com/JeffGeissler/Adaptive-Intelligence-PPM/blob/main/skills/aipm-decision-brief/SKILL.md#decision-evolution-record).
+
 ## When an agent performs the work
 
 Add the action authorized, its limits, the acceptance owner, and the evidence needed to confirm the outcome. Record the last confirmed state if a run stops. The [companion guide]({{ "/papers/managing-agent-performed-work-with-aippm/" | relative_url }}) includes a delegation agreement, an exception brief, and an acceptance and learning record.

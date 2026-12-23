@@ -1,10 +1,10 @@
 > **Fictional demo repository.** Lumen Ridge Outfitters, its people, its vendors, and every number here are synthetic. Nothing in this repository describes a real organization.
 
-# AIPM demo: Resolve Faster records
+# AIPPM demo: Resolve Faster records
 
-This repository holds the **AIPM records** for *Resolve Faster*, a fictional customer-support program at the fictional online outdoor-gear retailer Lumen Ridge Outfitters. It shows how outcome agreements, evidence briefs, decision briefs, experiment cards, dependency records, benefits reviews, and applied lessons can live as GitHub issues on a Project board, next to the tools where delivery data actually sits.
+This repository holds the **AIPPM records** for *Resolve Faster*, a fictional customer-support program at the fictional online outdoor-gear retailer Lumen Ridge Outfitters. It shows how outcome agreements, evidence briefs, decision briefs, experiment cards, dependency records, benefits reviews, and applied lessons can live as GitHub issues on a Project board, next to the tools where delivery data actually sits.
 
-AIPM (Adaptive Intelligence for Portfolio, Program, and Project Management) is an outcome-centered approach to project, program, and portfolio management. *Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.*
+AIPPM (Adaptive Intelligence for Portfolio, Program, and Project Management) is an outcome-centered approach to project, program, and portfolio management. *Human judgment establishes purpose and accepts responsibility; AI helps people examine evidence, challenge assumptions, and adapt.*
 
 ## Where things live in the demo
 
@@ -12,7 +12,7 @@ AIPM (Adaptive Intelligence for Portfolio, Program, and Project Management) is a
 |---|---|
 | monday.com | Portfolio candidates and the executive status board |
 | Jira | Delivery backlog, RF-3 test tracker, risks, dependencies |
-| **GitHub (this repo)** | AIPM records as issues, created from issue forms; Project board "Resolve Faster – AIPM Records" |
+| **GitHub (this repo)** | AIPPM records as issues, created from issue forms; Project board "Resolve Faster – AIPM Records" |
 | Documents | Status notes, vendor email, business case, experiment results (would live in SharePoint) |
 
 ## How records work
@@ -25,4 +25,4 @@ AIPM (Adaptive Intelligence for Portfolio, Program, and Project Management) is a
 
 ## Status
 
-Demonstration only. The records are illustrative; no field validation of AIPM is claimed.
+Demonstration only. The records are illustrative; no field validation of AIPPM is claimed.

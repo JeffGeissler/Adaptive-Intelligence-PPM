@@ -5,25 +5,42 @@ nav_order: 2
 description: "How a PMO uses human judgment and AI to turn delivery signals into decisions across teams, programs, and portfolios."
 ---
 
-# Adaptive Intelligence Portfolio and Program Management
+# Adaptive Intelligence PPM
 
 *Jeff Mitchell Geissler · Scale with Jeff · November 2026*
 
 A customer calls on Friday to ask when they can get started. The setup ticket was closed on Tuesday. At the next portfolio review, which team’s report would explain those three days? And if the sponsor can expand only one onboarding pilot, what would help them choose?
 
-**Adaptive Intelligence Portfolio and Program Management (AIPPM)** gives the PMO a way to answer. Start with the outcome the customer should experience. Use AI to assemble the records across teams. Ask the people who did the work to explain what happened. Bring the resulting choice to someone with authority to act, then return to the customer’s experience to see what changed.
+**Adaptive Intelligence PPM (AIPPM)** gives the PMO a way to answer. Start with the outcome the customer should experience. Use AI to assemble the records across teams. Ask the people who did the work to explain what happened. Bring the resulting choice to someone with authority to act, then return to the customer’s experience to see what changed.
 
 ## AIPPM at a glance
 
 **Human Intelligence + Artificial Intelligence = Adaptive Intelligence.** People supply context, judgment, and authority. Process makes the decision and follow-up explicit. Tools keep the evidence traceable. The cycle repeats as teams **assemble evidence, decide, deliver, and learn**.
 
-![Three leadership strategies guide decisions. People, process, and tools support the recurring cycle of assembling evidence, deciding, delivering, and learning.]({{ "/assets/images/aippm-framework-cycle.png" | relative_url }})
+![Three leadership principles guide decisions. People, process, and tools support the recurring cycle of assembling evidence, deciding, delivering, and learning.]({{ "/assets/images/aippm-framework-cycle.png" | relative_url }})
 
-| Leadership strategy | How it changes the onboarding review |
+| Leadership principle | How it changes the onboarding review |
 |---|---|
 | **True North** | The sponsor and the onboarding team agree what “getting started” means. Measure elapsed time from application to the customer’s first successful use. |
 | **Stay on Target** | Compare application, approval, setup, and first-use records for the same customers. If preparation gets faster while customers still wait, investigate the next handoff. |
 | **Break the Mold** | Ask the team receiving the handoff to design one change. Test it on a small group and check both waiting time and approval errors before expanding it. |
+
+## How to use the framework
+
+**Adaptive Intelligence for Portfolio, Program, and Project Management** complements Agile, Scrum, Lean and existing enterprise governance. Principles guide how we think. True North keeps purpose, beneficiaries, intended outcomes and strategic value clear. Stay on Target checks activity, investment and results against evidence. Break the Mold starts with leaders questioning their own practices and constraints and modeling responsible experiments.
+
+Disciplines define what we practice. Skills help us apply those practices. Evidence tells us when to adapt.
+
+| Discipline | Full scope |
+|---|---|
+| Strategic Intent | Strategic intent and value |
+| Shared Evidence | Evidence and shared understanding |
+| Risk Readiness | Risk and dependency readiness |
+| Adaptive Delivery | Adaptive delivery and learning |
+| Decision Economics | Decisions and economic judgment |
+| Learning Continuity | Leadership and learning continuity |
+
+Use any part of this optional cycle in an existing review. **Pause → Define the why → Question the how → Determine what must change → Design and conduct a bounded test → Evaluate the evidence → Realign.** People authorize tests, judge results and accept responsibility. [Map a decision to skills]({{ "/alignment/" | relative_url }}).
 
 ## What AI adds to a PMO review
 
@@ -35,12 +52,12 @@ In the white paper’s $100 cable account, the cable specification stayed the sa
 
 | Discipline | What the team brings to the buyer |
 |---|---|
-| **Strategic intent** | The deployment lead identifies the rack-start milestone and the customer commitment that depends on it. |
-| **Shared evidence** | The assistant links the dated quote, specification, and order status. The buyer confirms which terms still apply. |
-| **Risk readiness** | Compare the planned purchase date and supplier lead time with quote expiry and the installation date. Establish the last useful time to act. |
-| **Decision economics** | Compare requesting an extension, checking spares, and waiting. Finance checks the assumptions behind any estimate of idle-equipment cost. |
-| **Adaptive delivery** | The technical owner tests whether an available spare is compatible before changing the installation plan. |
-| **Learning continuity** | After receipt, the buyer checks which warning arrived early enough to help and revises the check for the next order. |
+| **Strategic Intent** | The deployment lead identifies the rack-start milestone and the customer commitment that depends on it. |
+| **Shared Evidence** | The assistant links the dated quote, specification, and order status. The buyer confirms which terms still apply. |
+| **Risk Readiness** | Compare the planned purchase date and supplier lead time with quote expiry and the installation date. Establish the last useful time to act. |
+| **Adaptive Delivery** | The technical owner tests whether an available spare is compatible before changing the installation plan. |
+| **Decision Economics** | Compare requesting an extension, checking spares, and waiting. Finance checks the assumptions behind any estimate of idle-equipment cost. |
+| **Learning Continuity** | After receipt, the buyer checks which warning arrived early enough to help and revises the check for the next order. |
 
 ## How the decision travels from team to portfolio
 

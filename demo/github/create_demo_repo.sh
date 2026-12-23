@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fictional demo: creates a PUBLIC GitHub repo of synthetic AIPM records for the fictional Lumen Ridge Outfitters.
+# Fictional demo: creates a PUBLIC GitHub repo of synthetic AIPPM records for the fictional Lumen Ridge Outfitters.
 #
 # Usage: ./create_demo_repo.sh [repo-name] [owner]
 #   repo-name  default: aipm-demo-resolve-faster
@@ -55,9 +55,9 @@ GIT_IDENTITY=()
 if [[ -z "$(git -C "$WORK_DIR/repo" config user.email || true)" ]]; then
   GIT_IDENTITY=(-c user.name="AIPM demo" -c user.email="aipm-demo@example.invalid")
 fi
-git -C "$WORK_DIR/repo" ${GIT_IDENTITY[@]+"${GIT_IDENTITY[@]}"} commit -q -m "Add fictional AIPM demo records template"
+git -C "$WORK_DIR/repo" ${GIT_IDENTITY[@]+"${GIT_IDENTITY[@]}"} commit -q -m "Add fictional AIPPM demo records template"
 gh repo create "$REPO" --public \
-  --description "Fictional AIPM demo: Resolve Faster records (synthetic data)" \
+  --description "Fictional AIPPM demo: Resolve Faster records (synthetic data)" \
   --source "$WORK_DIR/repo" --remote origin --push
 
 # 2. Labels
