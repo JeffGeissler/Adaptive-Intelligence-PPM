@@ -54,6 +54,6 @@ These are ongoing capabilities, not sequential gates.
 
 ## About
 
-**Jeff Mitchell Geissler** writes about program leadership, AI transformation, and business execution as *Scale with Jeff* on [Substack](https://scalewithjeff.substack.com) and [Medium](https://medium.com/@ccrhyyww).
+**Jeff Mitchell Geissler** writes about program leadership, AI transformation, and business execution as [Scale with Jeff](https://scalewithjeff.com/) on [Substack](https://scalewithjeff.substack.com) and [Medium](https://medium.com/@ccrhyyww).
 
 Content is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and adapt with attribution, non-commercially. For commercial use, workshops, or speaking, get in touch through Substack.
